@@ -1,0 +1,9 @@
+# Runtime dependencies. Versions are the ones tested. Regenerate requirements.lock with: tests/lock.sh
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+scipy==1.18.1
+soundfile==0.14.0
+mlx-whisper==0.4.3
+numba==0.68.1
+fcp-mcp @ https://github.com/abdulfatiraziz/fcp-mcp/archive/680c82acb5ccd73f0bda3e9c58cc24ba7a0585b2.tar.gz

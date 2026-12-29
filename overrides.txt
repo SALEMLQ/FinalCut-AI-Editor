@@ -1,0 +1,2 @@
+# mlx-whisper lists torch, but only its weight converter (torch_whisper.py) imports it. Skipping it saves about 540 MB.
+torch ; sys_platform == "never"

@@ -1,0 +1,33 @@
+# macOS, Python
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Media and Final Cut Pro projects never belong in this repository
+*.fcpbundle/
+*.fcpxml
+*.fcpxmld/
+*.mov
+*.mp4
+*.m4v
+*.mxf
+*.wav
+*.aif
+*.aiff
+*.mp3
+*.m4a
+
+# Models, caches, secrets, local state
+*.safetensors
+*.npz
+*.gguf
+.cache/
+.env*
+*.pem
+*.key
+.claude/
+*.jsonl
+skill/salem-ai-editor/memory/
+skill/salem-ai-editor/mcp-on-demand.json
