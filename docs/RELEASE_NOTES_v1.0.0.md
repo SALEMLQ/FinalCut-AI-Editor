@@ -11,7 +11,7 @@ First public release. Claude edits directly inside Final Cut Pro, with native to
 
 ## Install
 ```bash
-git clone https://github.com/OWNER/FinalCut-AI-Editor.git
+git clone https://github.com/salemnxi/FinalCut-AI-Editor.git
 cd FinalCut-AI-Editor
 ./install.sh
 ```
@@ -20,7 +20,7 @@ Then type `/salem-ai-editor` in a new Claude Code session, or in a local Code se
 **Needs:** Apple Silicon, macOS 26.6 or later, Final Cut Pro 13 or later, and Claude with Computer Use.
 
 ## Tests
-16 installation checks and 21 engine checks passed, plus native edits confirmed by screenshots and readback. One Mac was used: Apple M6, macOS 27.3.1, Final Cut Pro 13.0.1. Details: [docs/TESTING.md](https://github.com/OWNER/FinalCut-AI-Editor/blob/v1.0.0/docs/TESTING.md).
+16 installation checks and 21 engine checks passed, plus native edits confirmed by screenshots and readback. One Mac was used: Apple M6, macOS 27.3.1, Final Cut Pro 13.0.1. Details: [docs/TESTING.md](https://github.com/salemnxi/FinalCut-AI-Editor/blob/v1.0.0/docs/TESTING.md).
 
 ## Known limits
 - You press the final export.

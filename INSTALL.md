@@ -15,7 +15,7 @@ Check without installing anything:
 ## Install
 
 ```bash
-git clone https://github.com/OWNER/FinalCut-AI-Editor.git
+git clone https://github.com/salemnxi/FinalCut-AI-Editor.git
 cd FinalCut-AI-Editor
 ./install.sh
 ```
@@ -86,7 +86,7 @@ This removes the three paths created by the installer. It does not touch librari
 </div>
 
 ```bash
-git clone https://github.com/OWNER/FinalCut-AI-Editor.git
+git clone https://github.com/salemnxi/FinalCut-AI-Editor.git
 cd FinalCut-AI-Editor
 ./install.sh
 ```

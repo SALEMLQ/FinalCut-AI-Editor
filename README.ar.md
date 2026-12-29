@@ -64,7 +64,7 @@
 </div>
 
 ```bash
-git clone https://github.com/OWNER/FinalCut-AI-Editor.git
+git clone https://github.com/salemnxi/FinalCut-AI-Editor.git
 cd FinalCut-AI-Editor
 ./install.sh
 ```
