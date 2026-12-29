@@ -60,7 +60,7 @@ Version 1.0.0 · macOS · MIT License · Developed and maintained by **SALEM ALA
 ## Install
 
 ```bash
-git clone https://github.com/salemnxi/FinalCut-AI-Editor.git
+git clone https://github.com/SALEMLQ/FinalCut-AI-Editor.git
 cd FinalCut-AI-Editor
 ./install.sh
 ```
