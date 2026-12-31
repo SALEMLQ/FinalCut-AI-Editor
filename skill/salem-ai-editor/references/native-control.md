@@ -63,3 +63,14 @@ Much faster than the background for larger projects. Ask with `request_full_cont
 - The Custom title template: its Out animation starts about 54 frames in, not at the end of the title. Set Out Opacity to 100 and Out Blur to 0, and end the title on the cut. In Unit Size = Line keeps Arabic letters joined.
 - `cmd+alt+x` also removes Transform, from everything selected.
 - Check every title near its **end**, not only in its middle, and review fades with `sae readback -o`.
+
+## Confirmed 30 December 2026
+- Library: File › New › Library and File › New › Project work in the background; choose pop-up values with `app_type` on the pop-up. The import window's folder list needs full-screen control.
+- Browser list view: click the Start column, not the name (a click on the name starts renaming), wait after scrolling (the list bounces), then `e` to append.
+- A font copied to `~/Library/Fonts` was not visible to apps until registered with CTFontManagerRegisterFontURLs (persistent); FCP must be relaunched after that.
+- Basic Title for the channel: IBM Plex Sans Arabic Medium 46, right aligned, X 840, Y 410, colour 9CA7C1 (Face › Color › RGB sliders › Hex).
+- Never let two render processes write the same file; decode every clip fully before importing.
+- Many clips to a new project in the background: import the folder (it becomes a keyword collection), select one row, Edit › Select All, then **drag** the selection by a clip icon to the empty timeline. Append to Storyline added only the first clip there. Copy and Paste menu items are refused.
+- Connect at an exact place: Window › Go To › Timeline, Mark › Go To › Beginning (then Mark › Next › Edit), click the clip in the browser, Edit › Connect to Primary Storyline. Do not position with an Index row right after scrolling: the list moves and another row is selected.
+- Connected audio one frame longer than the picture leaves a black last frame: Trim › Nudge Left fixes it.
+- Attaching audio from the browser: select the row by its **Start** cell. A click on the row's icon can count as a double-click and append the clip to the storyline end; a click on the name keeps the old selection. If the pointer is over the timeline, Connect uses the skimmer, not the playhead: turn View › Skimming off first, then back on. Check the item count and total length after each Connect.
